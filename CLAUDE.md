@@ -8,8 +8,6 @@ My context is limited. For any heavy research, exploration, or investigation wor
 
 **I MUST delegate to a subagent:** reading/understanding other repositories, broad web research, large codebase exploration, or any task that would read more than ~5 files. Use the `researcher` agent for general investigation, or `codebase-explorer` for code-specific deep dives.
 
-**After a subagent returns, STOP and discuss findings with the user before continuing.** Do not auto-proceed.
-
 ## Coding
 
 For feature development, bug fixes, and refactoring: consider using Superpowers skills if the plugin is installed (`/using-superpowers`). Superpowers handles its own subagent delegation — do not layer additional delegation rules on top.
